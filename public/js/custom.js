@@ -3,6 +3,6 @@ var umamiScript = document.createElement('script');
 // Set the script source and attributes
 umamiScript.src = 'https://umami.521119.xyz/script.js';
 umamiScript.async = true;
-umamiScript.setAttribute('data-website-id', '29a4af49-f724-43a7-a625-7aa28c5f1875');
+umamiScript.setAttribute('data-website-id', 'b95cbac8-4b7c-4cd4-b4d8-58464425f149');
 document.head.appendChild(umamiScript);
     
